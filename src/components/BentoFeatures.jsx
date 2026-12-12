@@ -52,13 +52,14 @@ export function BentoFeatures() {
                 <Split className="h-5 w-5" aria-hidden="true" />
               </div>
               <h3 className="mt-5 text-2xl font-bold text-white">
-                SplitVault &amp; Simplified Net Balances
+                SplitVault, Exact Auto-Total &amp; Partial Settlements
               </h3>
               <p className="mt-2.5 text-sm leading-relaxed text-[#A3B8B1]">
-                Create roommate groups with invite codes, split bills by Equal,
-                Exact Amount, or Percentage, and let Raqmify net out who owes
-                whom. Settle multiple expenses in one shot with payment proof
-                verification and WhatsApp reminders.
+                Create roommate groups with invite codes and split bills with one
+                or more members using Equal, Percentage, or Exact Amount (total
+                auto-calculates as you type). Pay full or pay part with 25%,
+                50%, and 75% quick chips, track progress bars and payment
+                history, and protect shared records with creator-only deletion.
               </p>
               <div className="mt-5 flex flex-wrap gap-2">
                 <span className="rounded-full bg-[#00C896]/15 px-3 py-1 text-xs font-semibold text-[#5EEAD4]">
@@ -68,7 +69,10 @@ export function BentoFeatures() {
                   Amount you owe (Gold)
                 </span>
                 <span className="rounded-full bg-white/5 px-3 py-1 text-xs font-medium text-[#C3D5CF]">
-                  Easypaisa &amp; JazzCash proofs
+                  Full &amp; Partial Settle
+                </span>
+                <span className="rounded-full bg-white/5 px-3 py-1 text-xs font-medium text-[#C3D5CF]">
+                  Creator-Only Rules
                 </span>
               </div>
             </div>
@@ -110,8 +114,9 @@ export function BentoFeatures() {
             </h3>
             <p className="mt-2 text-sm leading-relaxed text-[#A3B8B1]">
               One tap masks every rupee figure as <code className="text-[#E5C169]">Rs ••••••</code>{' '}
-              across Dashboard, Expenses, and SplitVault. Backed by a 4-digit
-              Security PIN and fingerprint unlock.
+              across Dashboard, Expenses, and SplitVault. Backed by a
+              high-contrast 4-digit PIN capsule and fingerprint authorization
+              for unlocks and destructive actions.
             </p>
           </div>
 
@@ -140,11 +145,12 @@ export function BentoFeatures() {
             <Search className="h-5 w-5" aria-hidden="true" />
           </div>
           <h3 className="mt-4 text-lg font-bold text-white">
-            Personal Expenses &amp; Daily Averages
+            Personal Expenses &amp; Two-Step Swipe Delete
           </h3>
           <p className="mt-2 text-sm leading-relaxed text-[#A3B8B1]">
-            Log daily spending in seconds, filter by Food, Housing, Groceries,
-            or Transportation, and search transactions by name or note.
+            Log daily spending in seconds, filter by category or search by note,
+            and swipe any row right for safe two-step deletion (confirmation
+            sheet + PIN/fingerprint + instant Undo).
           </p>
         </motion.article>
 
@@ -164,8 +170,9 @@ export function BentoFeatures() {
             Signal-Only Push Notifications
           </h3>
           <p className="mt-2 text-sm leading-relaxed text-[#A3B8B1]">
-            Instant alerts only when someone splits a bill with you, submits or
-            verifies payment proof, adds you to a group, or sends a reminder.
+            Instant alerts only for the 8 SplitVault events that matter (new
+            splits, partial or full payment proofs, approvals, reminders), plus
+            automatic in-app update prompts on new releases.
           </p>
         </motion.article>
 
@@ -184,12 +191,13 @@ export function BentoFeatures() {
                 <Moon className="h-5 w-5" aria-hidden="true" />
               </div>
               <h3 className="mt-4 text-lg font-bold text-white">
-                Crisp Light &amp; Obsidian Dark Themes
+                Emerald Notch Dock &amp; Dual Themes
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-[#A3B8B1]">
-                Follows your system theme or lets you pick Off-White Emerald
-                Light Mode or Near-Black Dark Mode — complete with a floating
-                frosted-glass navbar and a Reduce Transparency toggle.
+                Navigate smoothly with the animated Emerald Notch Dock — a
+                gliding concave cutout, elevated glowing orb, long-press tab
+                labels, and Reduce Transparency mode across Off-White Emerald
+                Light and Obsidian Dark themes.
               </p>
             </div>
           </div>
@@ -216,12 +224,12 @@ export function BentoFeatures() {
             </div>
           </div>
           <h3 className="mt-4 text-lg font-bold text-white">
-            PDF Statements &amp; 60-Day Smart Retention
+            Direct PDF Downloads &amp; 60-Day Retention
           </h3>
           <p className="mt-2 text-sm leading-relaxed text-[#A3B8B1]">
-            Generate clean, itemized PDF expense statements anytime for your
-            records, while automatic 60-day archiving keeps active storage fast
-            and uncluttered.
+            Save itemized PDF expense statements directly to your phone
+            Downloads folder with a tap-to-open download notification and
+            one-tap Share, while 60-day smart archiving keeps storage fast.
           </p>
         </motion.article>
       </div>

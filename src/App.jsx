@@ -24,18 +24,18 @@ const STEPS = [
   },
   {
     num: '02',
-    title: 'Log Daily Personal Spend',
-    body: 'Add expenses in PKR by category and payment method, view your daily average, and toggle Privacy Mode anytime.',
+    title: 'Log Daily Spend & Export PDFs',
+    body: 'Add expenses in PKR by category, swipe right for two-step PIN-protected deletion with Undo, toggle Privacy Mode, or save statements straight to Downloads.',
   },
   {
     num: '03',
     title: 'Create or Join a SplitVault Group',
-    body: 'Share an 8-character invite code with roommates and split shared bills equally, by exact amount, or by percentage.',
+    body: 'Share an 8-character invite code and split bills with one or more roommates using Equal, Percentage, or Exact Amount with automatic total calculation.',
   },
   {
     num: '04',
-    title: 'Settle Net Balances with Proof',
-    body: 'Pay the simplified net amount once, upload payment proof, and get instant push confirmation when verified.',
+    title: 'Settle Full or Partial Balances',
+    body: 'Pay your simplified net balance in full or in parts (25%/50%/75% quick chips), upload payment proof, and track progress bars with instant verification alerts.',
   },
 ];
 
@@ -86,9 +86,10 @@ export default function App() {
 
                 <p className="mt-5 max-w-xl text-base leading-relaxed text-[#A3B8B1] sm:text-lg">
                   Track daily personal expenses in PKR, split hostel and
-                  roommate bills with SplitVault, hide balances in public with
-                  one-tap Privacy Mode, and settle debts cleanly with payment
-                  proofs.
+                  roommate bills with auto-calculated exact totals, settle in
+                  full or in parts with proof verification, download PDF
+                  statements straight to your phone, and mask balances in one
+                  tap.
                 </p>
 
                 <div className="mt-8 flex flex-wrap items-center gap-3.5">
@@ -116,16 +117,16 @@ export default function App() {
 
                 <div className="mt-8 grid max-w-md grid-cols-3 gap-3 border-t border-white/10 pt-6">
                   <div>
-                    <div className="text-sm font-bold text-white">Light &amp; Dark</div>
-                    <div className="text-xs text-[#89A199]">Dual native themes</div>
+                    <div className="text-sm font-bold text-white">Notch Dock</div>
+                    <div className="text-xs text-[#89A199]">Light &amp; Dark themes</div>
                   </div>
                   <div>
                     <div className="text-sm font-bold text-[#E5C169]">Privacy Eye</div>
-                    <div className="text-xs text-[#89A199]">Instant Rs masking</div>
+                    <div className="text-xs text-[#89A199]">PIN &amp; Rs masking</div>
                   </div>
                   <div>
                     <div className="text-sm font-bold text-[#00C896]">SplitVault</div>
-                    <div className="text-xs text-[#89A199]">Net balance engine</div>
+                    <div className="text-xs text-[#89A199]">Full &amp; partial settle</div>
                   </div>
                 </div>
               </motion.div>
