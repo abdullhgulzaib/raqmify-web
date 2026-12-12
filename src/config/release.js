@@ -1,7 +1,7 @@
 export const RELEASE_CONFIG = {
   appName: 'Raqmify',
   tagline: 'Your Money. Your Control.',
-  version: 'v1.1.0',
+  version: 'v1.1.1',
   packageName: 'app.raqmify.finance',
   apkSize: '66.1 MB',
   minAndroid: 'Android 7.0+',
