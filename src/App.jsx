@@ -348,11 +348,11 @@ export default function App() {
           <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-4 text-sm text-[#869E96] sm:flex-row sm:px-6">
             <div className="flex items-center gap-2.5">
               <img
-                src="/raqmify-mark.svg"
-                alt=""
-                width="24"
-                height="24"
-                className="h-6 w-6 rounded-md"
+                src="/raqmify-icon.png"
+                alt="Raqmify logo"
+                width="28"
+                height="28"
+                className="h-7 w-7 rounded-full object-cover ring-1 ring-[#00C896]/25"
               />
               <span className="font-semibold text-white">Raqmify</span>
               <span className="text-white/25">•</span>

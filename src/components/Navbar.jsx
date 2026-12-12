@@ -21,11 +21,11 @@ export function Navbar() {
       >
         <a href="#top" className="flex items-center gap-2.5 focus:outline-none">
           <img
-            src="/raqmify-mark.svg"
-            alt=""
-            width="34"
-            height="34"
-            className="h-8 w-8 rounded-lg"
+            src="/raqmify-icon.png"
+            alt="Raqmify logo"
+            width="36"
+            height="36"
+            className="h-9 w-9 rounded-full object-cover ring-1 ring-[#00C896]/35 shadow-sm"
           />
           <span className="text-lg font-bold tracking-tight text-white">
             Raqmify
